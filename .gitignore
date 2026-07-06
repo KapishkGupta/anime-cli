@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Project-specific
+history.json
+anikoto_catalog.json
+*.mp4
+*.mkv
+
+# VS Code / IDEs
+.vscode/
+.idea/

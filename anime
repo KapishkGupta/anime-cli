@@ -1,0 +1,8 @@
+#!/bin/bash
+# anime-cli launcher - auto-activates venv
+SCRIPT_PATH="$(realpath "$0")"
+DIR="$(cd "$(dirname "$SCRIPT_PATH")" && pwd)"
+if [ -d "$DIR/venv" ]; then
+    source "$DIR/venv/bin/activate"
+fi
+python3 "$DIR/anime-cli.py" "$@"
